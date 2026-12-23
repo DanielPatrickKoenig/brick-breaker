@@ -1,0 +1,340 @@
+{"frames": [
+
+{
+	"filename": "pointsburst_00000.png",
+	"frame": {"x":1,"y":1,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00001.png",
+	"frame": {"x":209,"y":1,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00002.png",
+	"frame": {"x":417,"y":1,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00003.png",
+	"frame": {"x":625,"y":1,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00004.png",
+	"frame": {"x":1,"y":199,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00005.png",
+	"frame": {"x":209,"y":199,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00006.png",
+	"frame": {"x":417,"y":199,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00007.png",
+	"frame": {"x":625,"y":199,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00008.png",
+	"frame": {"x":1,"y":397,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00009.png",
+	"frame": {"x":209,"y":397,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00010.png",
+	"frame": {"x":417,"y":397,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00011.png",
+	"frame": {"x":625,"y":397,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00012.png",
+	"frame": {"x":1,"y":595,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00013.png",
+	"frame": {"x":209,"y":595,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00014.png",
+	"frame": {"x":417,"y":595,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00015.png",
+	"frame": {"x":625,"y":595,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00016.png",
+	"frame": {"x":1,"y":793,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00017.png",
+	"frame": {"x":209,"y":793,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00018.png",
+	"frame": {"x":417,"y":793,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00019.png",
+	"frame": {"x":625,"y":793,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00020.png",
+	"frame": {"x":1,"y":991,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00021.png",
+	"frame": {"x":209,"y":991,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00022.png",
+	"frame": {"x":417,"y":991,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00023.png",
+	"frame": {"x":625,"y":991,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00024.png",
+	"frame": {"x":1,"y":1189,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00025.png",
+	"frame": {"x":1,"y":1387,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00026.png",
+	"frame": {"x":1,"y":1585,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00027.png",
+	"frame": {"x":1,"y":1783,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00028.png",
+	"frame": {"x":209,"y":1189,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00029.png",
+	"frame": {"x":417,"y":1189,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00030.png",
+	"frame": {"x":625,"y":1189,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00031.png",
+	"frame": {"x":209,"y":1387,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00032.png",
+	"frame": {"x":209,"y":1585,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00033.png",
+	"frame": {"x":209,"y":1783,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00034.png",
+	"frame": {"x":417,"y":1387,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00035.png",
+	"frame": {"x":625,"y":1387,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00036.png",
+	"frame": {"x":417,"y":1585,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00037.png",
+	"frame": {"x":417,"y":1783,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00038.png",
+	"frame": {"x":625,"y":1585,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00039.png",
+	"frame": {"x":625,"y":1783,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+},
+{
+	"filename": "pointsburst_00040.png",
+	"frame": {"x":1,"y":1,"w":206,"h":196},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":206,"h":196},
+	"sourceSize": {"w":206,"h":196}
+}],
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "burst.png",
+	"format": "RGBA8888",
+	"size": {"w":832,"h":1980},
+	"scale": "0.25",
+	"smartupdate": "$TexturePacker:SmartUpdate:6d2ba359b6c65f03977939efa55498a5:e8f6270bdf0efe01b8769a01ec79ecdc:fc63d2306e5ec6c2dfc0afcf3779af94$"
+}
+}

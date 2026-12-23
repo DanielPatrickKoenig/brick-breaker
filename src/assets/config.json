@@ -1,0 +1,38 @@
+{
+    "width": 800,
+    "height": 900,
+    "chainBlockColor": "#cccccc",
+    "lifeBlockColor": "#00ff00",
+    "paddle": {
+        "max": 100,
+        "maxBounceAngleDeg": 75,
+        "min": 0,
+        "speed": 70,
+        "width": 16
+    },
+    "blockGrid": {
+        "chainBlockCount": 3,
+        "colors": [
+            "#e63946",
+            "#f3722c",
+            "#f9c74f",
+            "#90be6d",
+            "#43aa8b",
+            "#4d908e",
+            "#577590",
+            "#9d4edd"
+        ],
+        "cols": 12,
+        "rows": 8,
+        "gapX": 0.6,
+        "gapY": 0.6,
+        "gridTop": 6,
+        "gridBottom": 42
+    },
+    "ballRadius": 1.8,
+    "paddleY": 92,
+    "paddleHeight": 3,
+    "baseSpeed": 55,
+    "speedRampPerLevel": 0.08,
+    "speedRampCap": 1.6
+}
