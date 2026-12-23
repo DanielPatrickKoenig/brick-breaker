@@ -1,5 +1,5 @@
 {
-    "base": "https://eprize-content.s3.us-east-1.amazonaws.com/game_worflow_concept/blocks/resources/",
+    "base": "https://danielpatrickkoenig.github.io/brick-breaker/resources/",
     "resources": {
         "_burst": "burst.png",
         "_1": "01.png",
